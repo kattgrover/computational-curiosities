@@ -16,10 +16,15 @@ h1 {
 
 h2 {
   font-family: "IM Fell DW Pica", serif;
-  font-size: 40px;
+  font-size: 28px;
 }
 
 .computational {
   display: block;
   font-family: "Handjet", monospace;
+  font-size: 100px;
+}
+
+.museum-title {
+  font-size: 100px;
 }
