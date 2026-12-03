@@ -32,3 +32,9 @@ h2 {
   margin-top: 20px;
   margin-bottom: 20px
 }
+
+p {
+  font-family: "IM Fell DW Pica", serif;
+  font-size: 22px;
+  font-style: italic;
+}
