@@ -18,5 +18,6 @@ h2 {
 }
 
 .computational {
+  display: block;
   font-family: "Pixelify Sans", monospace;
 }
