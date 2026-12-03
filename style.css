@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@400;700&family=IBM+Plex+Mono:wght@400;500&family=Pixelify+Sans:wght@400;700&display=swap');
+
 body {
   background-color: #EFE8D6;
   color: #354B3C;
@@ -7,4 +9,9 @@ body {
 
 h1 {
   font-family: serif;
+  font-size: 16px;
+}
+
+h2 {
+  font-size: 40px;
 }
