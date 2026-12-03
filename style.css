@@ -46,3 +46,8 @@ a {
 a:hover {
   color: #9C5044;
 }
+
+hr {
+  border: none;
+  border-top: 1 px solid #354B3C;
+}
