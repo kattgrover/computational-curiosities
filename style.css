@@ -4,3 +4,7 @@ body {
   text-align: center;
   font-family: monospace;
 }
+
+h1 {
+  font-family: serif;
+}
